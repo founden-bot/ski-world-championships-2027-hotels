@@ -32,6 +32,17 @@ Treinen op zaterdag 6 februari 2027, volgens de Zwitserse dienstregeling.
 | Bern | 1 h 16 min · één keer overstappen in Visp | 22:08 |
 | Genève | 2 h | 22:51 |
 
+## Hotels in het dal vlak bij een station
+
+Op 30 december 2026 hebben we op de websites van de hotels de ontbijttijden, de mogelijkheden om laat in te checken en de afstand tot het station nagekeken. Op de kaart ziet u welke kamers er op uw wedstrijddagen vrij zijn.
+
+- **Hôtel Élite** (Sion): Het station ligt op nog geen vijf minuten van het hotel. In het weekend is er vanaf 07.30 uur ontbijt. Wie eerder vertrekt, kan een ontbijtpakket bestellen en dat de avond ervoor bij de receptie ophalen.
+- **Hôtel Terminus** (Sierre): Tegenover het station van Sierre. Na het ontbijt in de bistro van het hotel loopt u naar de kabelspoorbaan. U hoeft dus niet eerst met de trein.
+- **Hotel Elite** (Visp): Het hotel ligt tegenover het station van Visp. Vanuit Bern en Zürich rijdt u er rechtstreeks naartoe. Op de wedstrijddag neemt u hier de trein naar Sierre.
+- **Hôtel de la Poste Sierre** (Sierre): Vijf minuten lopen van het station van Sierre, in de oude binnenstad. Dankzij het sleutelkluisje kunt u op elk uur inchecken. U krijgt de code voor aankomst.
+- **Hotel Ambassador** (Brig): Het hotel ligt op 200 meter van het station van Brig. Bel het hotel op de dag van aankomst als u na 21.00 uur verwacht aan te komen.
+- **Hôtel de la Poste Martigny** (Martigny): In het centrum van Martigny, vlak bij het station. Is uw kamer nog niet klaar, vraag dan bij de receptie of u uw bagage er tijdens de wedstrijd kunt achterlaten.
+
 ## Voordat u boekt
 
 **Zijn er nog hotels in Crans-Montana zelf?** Heel weinig. Het hotelblad La Revue des hôtels zocht op 23 december op het boekingsplatform van de VVV voor twee personen. Voor de nachten van 5 en 6 februari vond het één hotel, op de 6e vanaf 4.400 Zwitserse frank, en voor 13 februari geen. Sommige hotels verkopen alleen op hun eigen website, en appartementen komen en gaan, dus kijk op de kaart hierboven wat er vandaag is.
