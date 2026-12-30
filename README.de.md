@@ -32,6 +32,17 @@ Züge am Samstag, 6. Februar 2027, laut Schweizer Fahrplan.
 | Bern | 1 h 16 min · einmal umsteigen in Visp | 22:08 |
 | Genf | 2 h | 22:51 |
 
+## Hotels im Tal in Bahnhofsnähe
+
+Am 30. Dezember 2026 haben wir auf den Websites der Hotels nach Frühstückszeiten, später Anreise und dem Weg zum Bahnhof geschaut. Auf der Karte sehen Sie freie Zimmer für Ihre Renntage.
+
+- **Hôtel Élite** (Sion): Zum Bahnhof sind es weniger als fünf Minuten. Am Wochenende gibt es ab 07:30 Uhr Frühstück. Wer früher losfährt, kann ein Frühstück zum Mitnehmen bestellen und es am Vorabend an der Rezeption abholen.
+- **Hôtel Terminus** (Sierre): Direkt gegenüber dem Bahnhof Sierre. Nach dem Frühstück im Bistro des Hotels gehen Sie zu Fuß zur Standseilbahn. Die Zugfahrt nach Sierre entfällt.
+- **Hotel Elite** (Visp): Das Hotel liegt gegenüber dem Bahnhof Visp. Aus Bern und Zürich kommen Sie ohne Umsteigen an. Am Renntag fahren Sie von hier mit dem Zug nach Sierre.
+- **Hôtel de la Poste Sierre** (Sierre): Fünf Minuten zu Fuß vom Bahnhof Sierre, in der Altstadt. Mit dem Schlüsselkasten können Sie rund um die Uhr einchecken. Den Code schickt das Hotel vor der Anreise.
+- **Hotel Ambassador** (Brig): Das Hotel liegt 200 Meter vom Bahnhof Brig entfernt. Wenn Sie nach 21 Uhr ankommen, rufen Sie bitte am Anreisetag im Hotel an.
+- **Hôtel de la Poste Martigny** (Martigny): Im Zentrum von Martigny, nahe dem Bahnhof. Ist Ihr Zimmer morgens noch nicht fertig, fragen Sie an der Rezeption, ob Sie Ihr Gepäck während des Rennens dort lassen können.
+
 ## Vor dem Buchen
 
 **Gibt es in Crans-Montana selbst noch Hotels?** Sehr wenige. Das Hotelmagazin La Revue des hôtels hat am 23. Dezember auf der Buchungsplattform des Tourismusbüros für zwei Personen gesucht. Für die Nächte vom 5. und 6. Februar fand es ein Hotel, am 6. ab 4.400 Franken, für den 13. Februar keins. Manche Hotels verkaufen nur auf ihrer eigenen Website, und Ferienwohnungen kommen und gehen. Schauen Sie deshalb auf die Karte oben, sie zeigt den heutigen Stand.
