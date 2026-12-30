@@ -32,6 +32,17 @@ Trains du samedi 6 février 2027, d'après l'horaire suisse.
 | Berne | 1 h 16 min · un changement à Viège | 22:08 |
 | Genève | 2 h | 22:51 |
 
+## Hôtels de la vallée proches d’une gare
+
+Le 30 décembre 2026, nous avons consulté les sites des hôtels pour connaître les horaires du petit déjeuner, les possibilités d’arrivée tardive et le trajet jusqu’à la gare. La carte permet de vérifier les disponibilités aux dates des courses.
+
+- **Hôtel Élite** (Sion): La gare est à moins de cinq minutes. Le week-end, le petit déjeuner commence à 7 h 30. Si votre train part plus tôt, vous pouvez commander un petit déjeuner à emporter et le retirer à la réception la veille au soir.
+- **Hôtel Terminus** (Sierre): Juste en face de la gare de Sierre. Après le petit déjeuner au bistro de l’hôtel, vous pouvez rejoindre le funiculaire à pied.
+- **Hotel Elite** (Visp): L’hôtel est en face de la gare de Viège, desservie par des trains directs de Berne et de Zurich. Le jour de la course, vous y prenez le train pour Sierre.
+- **Hôtel de la Poste Sierre** (Sierre): Dans la vieille ville, à cinq minutes à pied de la gare de Sierre. La boîte à clés permet d’arriver à toute heure. L’hôtel envoie le code avant le séjour.
+- **Hotel Ambassador** (Brig): L’hôtel se trouve à 200 mètres de la gare de Brigue. Si vous arrivez après 21 h, prévenez l’hôtel par téléphone le jour de votre arrivée.
+- **Hôtel de la Poste Martigny** (Martigny): Au centre de Martigny, près de la gare. Si votre chambre n’est pas encore prête, demandez à la réception si vous pouvez y laisser vos bagages le temps de la course.
+
 ## Avant de réserver
 
 **Reste-t-il des hôtels à Crans-Montana même ?** Très peu. Le magazine La Revue des hôtels a cherché le 23 décembre sur la plateforme de l'office du tourisme, pour deux personnes. Pour les nuits du 5 et du 6 février, il a trouvé un seul hôtel, le 6 à partir de 4 400 francs suisses, et aucun pour le 13 février. Certains hôtels ne vendent que sur leur propre site, et des appartements apparaissent puis disparaissent : la carte ci-dessus montre ce qu'il y a aujourd'hui.
