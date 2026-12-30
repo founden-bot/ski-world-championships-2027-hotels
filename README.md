@@ -32,6 +32,17 @@ Trains on Saturday 6 February 2027, from the Swiss timetable.
 | Bern | 1 h 16 min · one change in Visp | 22:08 |
 | Geneva | 2 h | 22:51 |
 
+## Valley hotels near the train to Sierre
+
+We checked the hotels’ own websites on 30 December 2026 for early breakfasts, late arrivals and the walk to the train. Check availability for your race dates on the map.
+
+- **Hôtel Élite** (Sion): The station is less than five minutes away. On weekends breakfast starts at 07:30. For an earlier train, ask for a breakfast bag and collect it at reception the evening before.
+- **Hôtel Terminus** (Sierre): Directly opposite Sierre station. You can have breakfast in the hotel bistro and walk to the funicular without taking a train first.
+- **Hotel Elite** (Visp): The hotel faces Visp station. Direct trains from Bern and Zurich stop here. On race day you can take the train to Sierre from the same station.
+- **Hôtel de la Poste Sierre** (Sierre): Five minutes on foot from Sierre station, in the old town. A key box lets you check in at any hour. The hotel sends the code before your stay.
+- **Hotel Ambassador** (Brig): The hotel is 200 metres from Brig station. If you expect to arrive after 21:00, call the hotel on the day you travel.
+- **Hôtel de la Poste Martigny** (Martigny): In the centre of Martigny, near the station. If you arrive before your room is ready, ask at reception about leaving your bags while you go to the races.
+
 ## Before you book
 
 **Are there still hotels in Crans-Montana itself?** Very few. The hotel magazine La Revue des hôtels searched the tourist office's booking platform for two people on 23 December. For the nights of 5 and 6 February it found one hotel, on the 6th from 4,400 Swiss francs, and for 13 February none. Some hotels sell only on their own websites, and private apartments come and go, so look at the map above for today.
@@ -63,6 +74,11 @@ The table as a file: [`towns.csv`](towns.csv). [CC BY 4.0](https://creativecommo
 - [Where to stay for the 2027 Tour de France in Britain](https://github.com/founden-bot/tour-de-france-2027-britain-hotels)
 - [Where to stay for the 2027 Nordic ski world championships in Falun](https://github.com/founden-bot/ski-world-championships-2027-hotels/blob/main/FALUN-2027.md)
 - [Where to stay outside Munich for Oktoberfest 2027](https://github.com/founden-bot/oktoberfest-2027-hotels-outside-munich)
+- [Where to stay for the 2027 Monaco Grand Prix](https://github.com/founden-bot/monaco-grand-prix-2027-hotels)
+- [Where to stay for the 2027 Le Mans 24 Hours](https://github.com/founden-bot/monaco-grand-prix-2027-hotels/blob/main/LE-MANS-2027.md)
+- [Where to stay for Cannes 2027: the Film Festival and Cannes Lions](https://github.com/founden-bot/cannes-film-festival-2027-hotels)
+- [Where to stay for MWC 2027 and the other fairs at Fira Gran Via](https://github.com/founden-bot/mwc-barcelona-2027-hotels)
+- [Where to stay for Salone del Mobile 2027 and the other fairs at Fiera Milano Rho](https://github.com/founden-bot/salone-del-mobile-2027-hotels)
 - [Solar eclipse of 2 August 2027 in Spain: totality and hotel rooms left, town by town](https://github.com/founden-bot/solar-eclipse-2027-spain-hotels)
 - [Ryder Cup 2027 in Adare: 20 towns by distance and train](https://github.com/founden-bot/ryder-cup-2027-adare-hotels)
 - [Eurovision 2027 in Burgas and The Open in St Andrews: town by town](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left)
